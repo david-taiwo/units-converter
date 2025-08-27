@@ -1,0 +1,144 @@
+/* ================================
+   RESET & BASE STYLES
+==================================*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #1f2937;
+  --color-primary: #6943ff;
+  --color-secondary: #273549;
+  --color-text-light: #ffffff;
+  --font-main: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --radius: 12px;
+}
+
+body {
+  background: var(--color-bg);
+  font-family: var(--font-main);
+  color: var(--color-text-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ================================
+   LAYOUT CONTAINER
+==================================*/
+.container {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg);
+}
+
+/* ================================
+   HEADER SECTION
+==================================*/
+.header {
+  background: var(--color-primary);
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  border-bottom-left-radius: var(--radius);
+  border-bottom-right-radius: var(--radius);
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.header input {
+  text-decoration: none;
+  width: 20%;
+  height: 80px;
+  max-width: 300px;
+  padding: 0.6rem;
+  font-size: 1rem;
+  border: 2px solid var(--color-text-light);
+  border-radius: var(--radius);
+  background-color: var(--color-primary);
+  text-align: center;
+  color: var(--color-text-light);
+}
+
+.header button {
+  background: var(--color-secondary);
+  color: var(--color-text-light);
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.header button:hover {
+  background: #5a37d2;
+}
+
+/* ================================
+   CONTENT SECTION
+==================================*/
+.content {
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.length,
+.volume,
+.mass {
+  background: var(--color-secondary);
+  padding: 1rem;
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.length h4,
+.volume h4,
+.mass h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-light);
+}
+
+.length p,
+.volume p,
+.mass p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+==================================*/
+@media (max-width: 600px) {
+  .header h1 {
+    font-size: 1.5rem;
+  }
+
+  .header input,
+  .header button {
+    width: 90%;
+  }
+
+  .length,
+  .volume,
+  .mass {
+    width: 100%;
+  }
+}
